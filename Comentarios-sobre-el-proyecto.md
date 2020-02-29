@@ -15,3 +15,35 @@ https://documenter.getpostman.com/view/10059320/SzKZsbRo
 - Controlar time out en las request a las api (swapi a veces no devuelve bien la request o tarda mucho en responder)
 - Controlar de forma mas eficiente los errores que puedan surgir. 
 - Esconder api credentials con .gitignore
+
+### Estructura del proyecto
+![Estructura](https://i.gyazo.com/c6552c13e4aa1019339efab9e5cafd10.png)
+
+### Responsabilidad de cada archivo y flujo de la app:
+
+#### index.php
+- Hace los includes de cada cdn y de la hoja de estilos. 
+- Carga los componentes de Vue navbar y chat.
+
+#### js/app.js
+- Interacción del usuario con el Bot.
+- Llama al archivo conversation.php cada vez que el usuario envia un mensaje.
+
+#### api/conversation.php
+- Lógica principal de la conversación.
+- Se crean, almacenan y se utilizan los tokens para producir la conversación.
+- Se llama al archivo authentication.php para interactuar con la API y el Bot de inventa.
+- Devuelve la respuesta adecuada dependiendo de si la palabra es especial o no.
+- Para las respuestas especiales se llama al archivo AI.php.
+
+#### api/inbenta/authentication.php
+- Se encarga de la authentication con la API y de hacer requests al endpoint conversation. Devuelve una respuesta con o sin flag de no-results o una respuesta de Session expirada.
+
+#### api/AI.php
+- Se encarga de darle inteligencia adicional al Bot capturando palabras o casos especiales (como recibir 2 no-results seguidos) y devolviendo una respuesta mas adecuada
+.
+#### api/swapi/star_wars.php
+- Devuelve datos de star wars para las respuestas especiales que necesita AI.php
+
+#### api/helpers/curl.php
+- Se encarga de hacer las peticiones curl
