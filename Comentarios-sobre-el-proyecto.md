@@ -6,12 +6,12 @@
 - Me he encontrado con un problema de session expired que no comprendo muy bien ya que el valor 'expiration' del token no caduca y se reinicia correctamente. He parcheado el problema circunstancialmente. 
 - No he comentado mucho el código, intento hacer un código fácil de leer y auto-descriptivo. La responsabilidad de cada archivo es fácil de ver.
 
+Estos son los endpoints que he testeado con postman para aprender como configurar la API de Inbenta:
+https://documenter.getpostman.com/view/10059320/SzKZsbRo
+
 ### Mejoras posibles:
 - Mejorar el ciclo de vida de las variables de session.
 - Abstraer aún mas el código en diferentes archivos para cumplir el principio de responsabilidad única sobretodo en el frontend.
 - Controlar time out en las request a las api (swapi a veces no devuelve bien la request o tarda mucho en responder)
 - Controlar de forma mas eficiente los errores que puedan surgir. 
 - Esconder api credentials con .gitignore
-
-Estos son los endpoints que he testeado con postman para aprender como configurar la API de Inbenta:
-https://documenter.getpostman.com/view/10059320/SzKZsbRo
