@@ -14,6 +14,7 @@ https://documenter.getpostman.com/view/10059320/SzKZsbRo
 - Abstraer aún mas el código en diferentes archivos para cumplir el principio de responsabilidad única sobretodo en el frontend.
 - Controlar time out en las request a las api (swapi a veces no devuelve bien la request o tarda mucho en responder)
 - Controlar de forma mas eficiente los errores que puedan surgir. 
+- Unificar la función js de mandar mensaje al chat (userMessage y botMessage).
 - Esconder api credentials con .gitignore
 
 ### Estructura del proyecto
